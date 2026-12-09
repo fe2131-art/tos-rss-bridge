@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the RSS-Bridge TOS 7 Docker application.
+# File name MUST be: rss-bridge.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge 为您的 TerraMaster NAS 上的网站生成 RSS 和 Atom 订阅源——即使这些网站本身没有订阅源——全部在单个容器内。基于官方 rssbridge/rss-bridge 容器镜像打包（Unlicense）。您的 config.ini.php、白名单和自定义桥接保存在应用数据文件夹中，无需外部数据库。默认没有登录：任何能访问该端口的人都可以使用所有桥接。它必须通过互联网抓取目标网站来生成订阅源，网站变化时单个桥接可能会失效。连接为明文 HTTP：请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 97 MB。"
+
+[zh-hk]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge 為您的 TerraMaster NAS 上的網站生成 RSS 和 Atom 訂閱源——即使這些網站本身沒有訂閱源——全部在單個容器內。基於官方 rssbridge/rss-bridge 容器映像打包（Unlicense）。您的 config.ini.php、白名單和自訂橋接保存在應用程式資料夾中，無需外部資料庫。預設沒有登入：任何能存取該連接埠的人都可以使用所有橋接。它必須透過網際網路抓取目標網站來生成訂閱源，網站變化時個別橋接可能會失效。連線為明文 HTTP：請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 97 MB。"
+
+[en-us]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge generates RSS and Atom feeds for websites that do not offer one, on your TerraMaster NAS, in a single container. Packaged from the official rssbridge/rss-bridge container image (Unlicense). Your config.ini.php, whitelist and custom bridges stay in the app data folder; no external database is needed. There is no login by default: anyone who can reach the port can use every bridge. It must fetch the target websites over the internet to build feeds, and individual bridges can break when those sites change. Plain HTTP: trusted LAN only, never expose it to the internet. First download about 97 MB."
+
+[ko-kr]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge는 TerraMaster NAS에서 피드가 없는 웹사이트를 위한 RSS 및 Atom 피드를 단일 컨테이너에서 생성합니다. 공식 rssbridge/rss-bridge 컨테이너 이미지(Unlicense)로 패키징되었습니다. config.ini.php, 화이트리스트 및 사용자 지정 브리지는 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요하지 않습니다. 기본적으로 로그인이 없어 포트에 접근할 수 있는 누구나 모든 브리지를 사용할 수 있습니다. 피드를 만들려면 인터넷을 통해 대상 웹사이트를 가져와야 하며, 사이트가 변경되면 개별 브리지가 동작하지 않을 수 있습니다. 평문 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 97 MB입니다."
+
+[ja-jp]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge は、フィードを提供していないウェブサイト向けの RSS / Atom フィードを TerraMaster NAS 上の単一コンテナで生成します。公式 rssbridge/rss-bridge コンテナイメージ（Unlicense）でパッケージングされています。config.ini.php、ホワイトリスト、カスタムブリッジはアプリのデータフォルダに保存され、外部データベースは不要です。既定ではログインがなく、ポートに到達できる人は誰でもすべてのブリッジを使えます。フィード生成のため対象サイトをインターネット経由で取得する必要があり、サイト側の変更で個別のブリッジが壊れる場合があります。平文 HTTP のため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 97 MB です。"
+
+[de-de]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge erzeugt RSS- und Atom-Feeds für Websites, die keinen anbieten, auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen rssbridge/rss-bridge-Container-Image (Unlicense). Ihre config.ini.php, Whitelist und eigenen Bridges bleiben im App-Datenordner; keine externe Datenbank nötig. Standardmäßig gibt es keine Anmeldung: Jeder, der den Port erreichen kann, kann alle Bridges nutzen. Zum Erstellen der Feeds muss es die Ziel-Websites über das Internet abrufen, und einzelne Bridges können brechen, wenn sich diese Sites ändern. Unverschlüsseltes HTTP: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 97 MB."
+
+[fr-fr]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge génère des flux RSS et Atom pour les sites web qui n'en proposent pas, sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle rssbridge/rss-bridge (Unlicense). Votre config.ini.php, votre liste blanche et vos bridges personnalisés restent dans le dossier de données de l'application ; aucune base externe n'est requise. Il n'y a pas de connexion par défaut : toute personne pouvant atteindre le port peut utiliser tous les bridges. Il doit récupérer les sites cibles via Internet pour construire les flux, et certains bridges peuvent cesser de fonctionner lorsque ces sites changent. HTTP en clair : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 97 Mo."
+
+[it-it]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genera feed RSS e Atom per i siti web che non ne offrono uno, sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale rssbridge/rss-bridge (Unlicense). La tua config.ini.php, la whitelist e i bridge personalizzati restano nella cartella dati dell'app; non serve un database esterno. Per impostazione predefinita non c'è alcun accesso: chiunque possa raggiungere la porta può usare ogni bridge. Deve scaricare i siti di destinazione da Internet per costruire i feed, e i singoli bridge possono smettere di funzionare quando quei siti cambiano. HTTP in chiaro: solo LAN fidata, non esporlo mai a Internet. Primo download circa 97 MB."
+
+[es-es]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genera fuentes RSS y Atom para sitios web que no ofrecen ninguna, en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial rssbridge/rss-bridge (Unlicense). Tu config.ini.php, tu lista blanca y tus bridges personalizados se quedan en la carpeta de datos de la app; no se necesita una base de datos externa. No hay inicio de sesión por defecto: cualquiera que pueda llegar al puerto puede usar todos los bridges. Debe descargar los sitios web de destino por Internet para crear las fuentes, y los bridges individuales pueden dejar de funcionar cuando esos sitios cambian. HTTP sin cifrar: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 97 MB."
+
+[hu-hu]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "Az RSS-Bridge RSS- és Atom-hírcsatornákat készít olyan webhelyekhez, amelyek nem kínálnak ilyet, a TerraMaster NAS-án, egyetlen konténerben. A hivatalos rssbridge/rss-bridge konténerképből csomagolva (Unlicense). A config.ini.php, a fehérlista és az egyéni bridge-ek az alkalmazás adatmappájában maradnak; nincs szükség külső adatbázisra. Alapértelmezés szerint nincs bejelentkezés: aki eléri a portot, minden bridge-et használhat. A hírcsatornák elkészítéséhez interneten keresztül kell letöltenie a célwebhelyeket, és az egyes bridge-ek elromolhatnak, ha ezek a helyek megváltoznak. Titkosítatlan HTTP: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 97 MB."
+
+[pl-pl]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge generuje kanały RSS i Atom dla witryn, które ich nie oferują, na Twoim NAS-ie TerraMaster, w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera rssbridge/rss-bridge (Unlicense). Twój plik config.ini.php, biała lista i własne bridge pozostają w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych. Domyślnie nie ma logowania: każdy, kto może połączyć się z portem, może używać wszystkich bridge'y. Aby zbudować kanały, musi pobierać docelowe witryny z internetu, a poszczególne bridge mogą przestać działać, gdy te witryny się zmienią. Zwykłe HTTP: tylko zaufana sieć LAN, nigdy nie wystawiaj na internet. Pierwsze pobranie około 97 MB."
+
+[tr-tr]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge, TerraMaster NAS'ınızda tek bir kapsayıcıda, besleme sunmayan web siteleri için RSS ve Atom beslemeleri oluşturur. Resmi rssbridge/rss-bridge kapsayıcı görüntüsünden paketlenmiştir (Unlicense). config.ini.php dosyanız, beyaz listeniz ve özel bridge'leriniz uygulama veri klasöründe kalır; harici veritabanı gerekmez. Varsayılan olarak oturum açma yoktur: bağlantı noktasına ulaşabilen herkes tüm bridge'leri kullanabilir. Beslemeleri oluşturmak için hedef web sitelerini internet üzerinden getirmesi gerekir ve bu siteler değiştiğinde bazı bridge'ler çalışmayabilir. Düz HTTP: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 97 MB."
+
+[ru-ru]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge создаёт RSS- и Atom-ленты для сайтов, которые их не предлагают, на вашем NAS TerraMaster в одном контейнере. Упаковано из официального образа контейнера rssbridge/rss-bridge (Unlicense). Ваш config.ini.php, белый список и пользовательские мосты хранятся в папке данных приложения; внешняя база данных не нужна. По умолчанию входа нет: любой, кто может достичь порта, может использовать все мосты. Для создания лент ему нужно загружать целевые сайты через интернет, а отдельные мосты могут перестать работать, когда эти сайты изменятся. Обычный HTTP: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка около 97 МБ."
+
+[pt-pt]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "O RSS-Bridge gera feeds RSS e Atom para sites que não os oferecem, no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial rssbridge/rss-bridge (Unlicense). O seu config.ini.php, a lista de permissões e as bridges personalizadas ficam na pasta de dados da aplicação; não é necessária uma base de dados externa. Não há início de sessão por predefinição: qualquer pessoa que consiga alcançar a porta pode usar todas as bridges. Tem de obter os sites de destino pela internet para construir os feeds, e bridges individuais podem deixar de funcionar quando esses sites mudam. HTTP simples: apenas numa LAN de confiança, nunca o exponha à internet. Primeira transferência de cerca de 97 MB."
+
+[cs-cz]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge vytváří RSS a Atom kanály pro weby, které je nenabízejí, na vašem NAS TerraMaster v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru rssbridge/rss-bridge (Unlicense). Váš config.ini.php, whitelist a vlastní bridge zůstávají ve složce dat aplikace; není potřeba externí databáze. Ve výchozím nastavení není žádné přihlášení: každý, kdo dosáhne na port, může používat všechny bridge. K sestavení kanálů musí stahovat cílové weby přes internet a jednotlivé bridge se mohou rozbít, když se tyto weby změní. Nešifrované HTTP: pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení asi 97 MB."
+
+[da-dk]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genererer RSS- og Atom-feeds til websteder, der ikke tilbyder et, på din TerraMaster NAS i en enkelt container. Pakket fra det officielle rssbridge/rss-bridge-containerimage (Unlicense). Din config.ini.php, whitelist og brugerdefinerede bridges bliver i appens datamappe; der er ikke brug for en ekstern database. Der er ingen login som standard: alle, der kan nå porten, kan bruge alle bridges. Den skal hente målwebstederne over internettet for at bygge feeds, og enkelte bridges kan gå i stykker, når disse sider ændrer sig. Almindelig HTTP: kun på et betroet LAN, udsæt den aldrig for internettet. Første download cirka 97 MB."
+
+[nl-nl]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genereert RSS- en Atom-feeds voor websites die er geen aanbieden, op je TerraMaster NAS in één container. Verpakt vanuit de officiële rssbridge/rss-bridge-containerimage (Unlicense). Je config.ini.php, whitelist en aangepaste bridges blijven in de app-datamap; er is geen externe database nodig. Er is standaard geen login: iedereen die de poort kan bereiken, kan alle bridges gebruiken. Het moet de doelwebsites via internet ophalen om feeds te bouwen, en afzonderlijke bridges kunnen breken als die sites veranderen. Gewone HTTP: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 97 MB."
+
+[nb-no]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genererer RSS- og Atom-feeds for nettsteder som ikke tilbyr en, på din TerraMaster NAS i én container. Pakket fra det offisielle rssbridge/rss-bridge-containerbildet (Unlicense). Din config.ini.php, whitelist og egendefinerte bridges blir i appens datamappe; ingen ekstern database er nødvendig. Det er ingen innlogging som standard: alle som kan nå porten, kan bruke alle bridges. Den må hente målnettstedene over internett for å bygge feeds, og enkelte bridges kan slutte å virke når disse sidene endrer seg. Vanlig HTTP: kun på et pålitelig LAN, aldri eksponer den for internett. Første nedlasting cirka 97 MB."
+
+[sv-se]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge genererar RSS- och Atom-flöden för webbplatser som inte erbjuder något, på din TerraMaster NAS i en enda container. Paketerat från den officiella rssbridge/rss-bridge-containeravbildningen (Unlicense). Din config.ini.php, vitlista och anpassade bridges stannar i appens datamapp; ingen extern databas behövs. Det finns ingen inloggning som standard: alla som kan nå porten kan använda alla bridges. Den måste hämta målwebbplatserna via internet för att bygga flöden, och enskilda bridges kan sluta fungera när dessa sidor ändras. Vanlig HTTP: endast på ett betrott LAN, exponera den aldrig för internet. Första nedladdningen cirka 97 MB."
+
+[el-gr]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "Το RSS-Bridge δημιουργεί ροές RSS και Atom για ιστότοπους που δεν προσφέρουν, στο TerraMaster NAS σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ rssbridge/rss-bridge (Unlicense). Το config.ini.php, η whitelist και τα προσαρμοσμένα bridges σας παραμένουν στον φάκελο δεδομένων της εφαρμογής· δεν χρειάζεται εξωτερική βάση δεδομένων. Δεν υπάρχει σύνδεση από προεπιλογή: όποιος μπορεί να φτάσει στη θύρα μπορεί να χρησιμοποιήσει όλα τα bridges. Πρέπει να ανακτά τους ιστότοπους-στόχους μέσω διαδικτύου για να δημιουργήσει ροές, και μεμονωμένα bridges μπορεί να σταματήσουν να λειτουργούν όταν αυτοί οι ιστότοποι αλλάζουν. Απλό HTTP: μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 97 MB."
+
+[ro-ro]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge generează fluxuri RSS și Atom pentru site-uri web care nu oferă unul, pe NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container rssbridge/rss-bridge (Unlicense). Fișierul dvs. config.ini.php, lista albă și bridge-urile personalizate rămân în folderul de date al aplicației; nu este necesară o bază de date externă. Nu există autentificare implicit: oricine poate ajunge la port poate folosi toate bridge-urile. Trebuie să preia site-urile țintă prin internet pentru a construi fluxuri, iar bridge-urile individuale se pot strica atunci când acele site-uri se schimbă. HTTP simplu: numai într-o rețea locală de încredere, nu îl expuneți niciodată la internet. Prima descărcare aproximativ 97 MB."
+
+[th-th]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge สร้างฟีด RSS และ Atom สำหรับเว็บไซต์ที่ไม่มีฟีด บน TerraMaster NAS ของคุณในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์ทางการ rssbridge/rss-bridge (Unlicense) ไฟล์ config.ini.php รายการที่อนุญาต และบริดจ์แบบกำหนดเองของคุณจะอยู่ในโฟลเดอร์ข้อมูลของแอป ไม่ต้องใช้ฐานข้อมูลภายนอก โดยค่าเริ่มต้นไม่มีการเข้าสู่ระบบ: ใครก็ตามที่เข้าถึงพอร์ตได้สามารถใช้บริดจ์ทั้งหมดได้ ต้องดึงเว็บไซต์เป้าหมายผ่านอินเทอร์เน็ตเพื่อสร้างฟีด และบริดจ์บางตัวอาจใช้งานไม่ได้เมื่อเว็บไซต์เหล่านั้นเปลี่ยนแปลง HTTP แบบธรรมดา: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด ดาวน์โหลดครั้งแรกประมาณ 97 MB"
+
+[vi-vn]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge tạo nguồn cấp RSS và Atom cho các trang web không cung cấp, trên NAS TerraMaster của bạn, trong một vùng chứa duy nhất. Đóng gói từ hình ảnh vùng chứa chính thức rssbridge/rss-bridge (Unlicense). config.ini.php, danh sách trắng và các bridge tùy chỉnh của bạn nằm trong thư mục dữ liệu của ứng dụng; không cần cơ sở dữ liệu bên ngoài. Mặc định không có đăng nhập: bất kỳ ai có thể truy cập cổng đều có thể dùng mọi bridge. Nó phải tải các trang web đích qua internet để tạo nguồn cấp, và từng bridge có thể ngừng hoạt động khi các trang đó thay đổi. HTTP thuần: chỉ dùng trong LAN tin cậy, không bao giờ phơi ra internet. Tải xuống lần đầu khoảng 97 MB."
+
+[id-id]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge membuat umpan RSS dan Atom untuk situs web yang tidak menyediakannya, di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer resmi rssbridge/rss-bridge (Unlicense). config.ini.php, daftar putih, dan bridge khusus Anda tetap di folder data aplikasi; tidak perlu basis data eksternal. Secara bawaan tidak ada login: siapa pun yang dapat mencapai port dapat menggunakan semua bridge. Ia harus mengambil situs web target melalui internet untuk membuat umpan, dan bridge tertentu dapat rusak saat situs tersebut berubah. HTTP biasa: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 97 MB."
+
+[ar-sa]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "يُنشئ RSS-Bridge خلاصات RSS وAtom للمواقع التي لا توفرها، على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُعبأ من صورة الحاوية الرسمية rssbridge/rss-bridge (Unlicense). يبقى ملف config.ini.php والقائمة البيضاء والجسور المخصصة في مجلد بيانات التطبيق؛ لا حاجة إلى قاعدة بيانات خارجية. لا يوجد تسجيل دخول افتراضيًا: يمكن لأي شخص يصل إلى المنفذ استخدام كل الجسور. يجب عليه جلب المواقع المستهدفة عبر الإنترنت لبناء الخلاصات، وقد تتوقف جسور فردية عن العمل عندما تتغير تلك المواقع. HTTP عادي: على شبكة محلية موثوقة فقط، ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 97 MB."
+
+[he-il]
+name = "RSS-Bridge"
+auth = "__PUBLISHER__"
+descript = "RSS-Bridge יוצר עדכוני RSS ו-Atom לאתרים שאינם מציעים עדכון, על ה-NAS של TerraMaster שלך, במכולה אחת. ארוז מתמונת המכולה הרשמית rssbridge/rss-bridge (Unlicense). קובץ config.ini.php, הרשימה הלבנה והגשרים המותאמים אישית נשארים בתיקיית נתוני האפליקציה; אין צורך במסד נתונים חיצוני. אין כניסה כברירת מחדל: כל מי שיכול להגיע לפורט יכול להשתמש בכל הגשרים. עליו להביא את אתרי היעד דרך האינטרנט כדי לבנות עדכונים, וגשרים בודדים עלולים להפסיק לעבוד כאשר אתרים אלה משתנים. HTTP רגיל: רק ברשת מקומית מהימנה, לעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-97 MB."
